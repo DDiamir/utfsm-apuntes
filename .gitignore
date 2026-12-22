@@ -1,0 +1,14 @@
+# Política de lista blanca: excluye código fuente (.tex, .sty, .cls, .bib),
+# recursos gráficos, subcarpetas internas (partes/) y auxiliares de compilación.
+*
+
+# Archivos permitidos en la raíz del repositorio
+!/.gitignore
+!/README.md
+!/AGENTS.md
+
+# Permitir carpetas de ramos en el primer nivel (sin carpetas ocultas)
+# y únicamente el PDF final compilado dentro de cada ramo
+!/*/
+/.*/
+!/*/*.pdf
