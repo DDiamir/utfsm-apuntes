@@ -5,6 +5,7 @@
 # Archivos permitidos en la raíz del repositorio
 !/.gitignore
 !/README.md
+!/LICENSE
 !/AGENTS.md
 
 # Permitir carpetas de ramos en el primer nivel (sin carpetas ocultas)

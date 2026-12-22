@@ -10,7 +10,7 @@ Los apuntes siguen un **estilo directo, operativo y orientado a la resolución d
 
 ## Contenido del repositorio
 
-En el repositorio solo se publican los **archivos PDF finales** dentro de la carpeta de cada ramo (junto con este `README.md` y `.gitignore` en la raíz). El código fuente en LaTeX (`.tex`), las imágenes fuente, las subcarpetas internas y los archivos auxiliares de compilación no se suben a GitHub.
+En el repositorio solo se publican los **archivos PDF finales** dentro de la carpeta de cada ramo (junto con este `README.md`, `LICENSE` y `.gitignore` en la raíz). El código fuente en LaTeX (`.tex`), las imágenes fuente, las subcarpetas internas y los archivos auxiliares de compilación no se suben a GitHub.
 
 ## Ramos y estructura actual
 
@@ -19,3 +19,7 @@ En el repositorio solo se publican los **archivos PDF finales** dentro de la car
 | [`Introduccion_Al_Calculo/`](./Introduccion_Al_Calculo/) | Introducción al Cálculo | Listo (30 de 30 secciones; PDF final publicado) |
 
 Los futuros ramos de Física, Cálculo y Álgebra se agregarán como carpetas propias en la raíz a medida que se redacten y publiquen sus PDFs.
+
+## Licencia
+
+Los apuntes en formato **PDF** publicados en este repositorio se distribuyen bajo la licencia **[Creative Commons Atribución-NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/)**, atribuida a **ADAL (`github.com/DDiamir`)**. Puedes consultar el detalle en [`LICENSE`](./LICENSE).
